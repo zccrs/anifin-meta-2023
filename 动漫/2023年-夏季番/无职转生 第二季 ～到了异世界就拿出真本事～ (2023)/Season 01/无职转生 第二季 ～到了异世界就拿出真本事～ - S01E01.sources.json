@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "work_id": "c7b03755ca45",
+  "title": "无职转生 第二季 ～到了异世界就拿出真本事～",
+  "year": "2023",
+  "tmdb": "94664",
+  "path": "动漫/2023年-夏季番/无职转生 第二季 ～到了异世界就拿出真本事～ (2023)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 无职转生 2期 / Mushoku Tensei S2 - 00 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:558e0710ec2a7473e989ca9ad678563e8cda800b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 730301726,
+      "pub": "2023/07/06 13:26",
+      "page_url": "https://mikanani.me/Home/Episode/558e0710ec2a7473e989ca9ad678563e8cda800b",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[北宇治字幕组] 无职转生Ⅱ ～到了异世界就拿出真本事～/ Mushoku Tensei - Season 2 [00][WebRip][1080p][HEVC_AAC][简繁内封][无修正]",
+      "magnet": "magnet:?xt=urn:btih:d9f212b42c6b10a0401fffcf40ef326a412e3112&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 324376985,
+      "pub": "2023/07/03 15:55",
+      "page_url": "https://mikanani.me/Home/Episode/d9f212b42c6b10a0401fffcf40ef326a412e3112",
+      "score": 715,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[北宇治字幕组] 无职转生Ⅱ ～到了异世界就拿出真本事～/ Mushoku Tensei - Season 2 [00][WebRip][1080p][HEVC_AAC][繁体内嵌][无修正]",
+      "magnet": "magnet:?xt=urn:btih:3806cfa84755946695133e3dbf0efcb5f7ffb347&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 331255644,
+      "pub": "2023/07/03 15:54",
+      "page_url": "https://mikanani.me/Home/Episode/3806cfa84755946695133e3dbf0efcb5f7ffb347",
+      "score": 695,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[北宇治字幕组] 无职转生Ⅱ ～到了异世界就拿出真本事～/ Mushoku Tensei - Season 2 [00][WebRip][1080p][HEVC_AAC][简体内嵌][无修正]",
+      "magnet": "magnet:?xt=urn:btih:376c7f81ddf7d5cef64d57404c4ddc915c77ccc1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 331098357,
+      "pub": "2023/07/03 15:53",
+      "page_url": "https://mikanani.me/Home/Episode/376c7f81ddf7d5cef64d57404c4ddc915c77ccc1",
+      "score": 695,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[星空字幕组][无职转生Ⅱ～到了异世界就拿出真本事～ / Mushoku Tensei S2][00][简日双语][1080P][WEBrip][MP4]（急招校对、后期）",
+      "magnet": "magnet:?xt=urn:btih:15b709b2acf988211428be0eedaccdb125e0779f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 566556098,
+      "pub": "2023/07/04 11:41",
+      "page_url": "https://mikanani.me/Home/Episode/15b709b2acf988211428be0eedaccdb125e0779f",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "星空字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[星空字幕组][无职转生Ⅱ～到了异世界就拿出真本事～ / Mushoku Tensei S2][00][繁日双语][1080P][WEBrip][MP4]（急招校对、后期）",
+      "magnet": "magnet:?xt=urn:btih:85a8a5465ed0da906c6c5538a439bfda2d0e7d75&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 566451240,
+      "pub": "2023/07/04 11:59",
+      "page_url": "https://mikanani.me/Home/Episode/85a8a5465ed0da906c6c5538a439bfda2d0e7d75",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "星空字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[无职转生 2期 / Mushoku Tensei S2][00][1080p][繁日双语][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:950cf07a4913f7f107d21b75870e042c65c06fc0&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 528062873,
+      "pub": "2023/07/04 23:05",
+      "page_url": "https://mikanani.me/Home/Episode/950cf07a4913f7f107d21b75870e042c65c06fc0",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[无职转生 2期 / Mushoku Tensei S2][00][1080p][简日双语][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:bf02e5b696dd9e0371e10e13f6cbb1df65e2c4df&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 527958016,
+      "pub": "2023/07/04 23:06",
+      "page_url": "https://mikanani.me/Home/Episode/bf02e5b696dd9e0371e10e13f6cbb1df65e2c4df",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 无职转生～到了异世界就拿出真本事～ S2 / Mushoku Tensei S2 [00][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:765321ee06bb823dca1f84c24661062591f476b1&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 309717893,
+      "pub": "2023/07/05 23:02",
+      "page_url": "https://mikanani.me/Home/Episode/765321ee06bb823dca1f84c24661062591f476b1",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 无职转生～到了异世界就拿出真本事～ S2 / Mushoku Tensei S2 [00][1080p][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:baf558937c95eefae2d26f12346a1d99bcc4b198&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 513215037,
+      "pub": "2023/07/05 22:50",
+      "page_url": "https://mikanani.me/Home/Episode/baf558937c95eefae2d26f12346a1d99bcc4b198",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 无职转生～到了异世界就拿出真本事～ S2 / Mushoku Tensei S2 [00][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:3e8030afd5cb3df7eea332da5b7d41220510aa69&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 513005322,
+      "pub": "2023/07/05 22:48",
+      "page_url": "https://mikanani.me/Home/Episode/3e8030afd5cb3df7eea332da5b7d41220510aa69",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 无职转生～到了异世界就拿出真本事～ S2 / Mushoku Tensei S2 [00][1080P@60FPS][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:4500725ed14b4d0623169c0de09162f34b38ad4d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511285657,
+      "pub": "2023/07/05 23:01",
+      "page_url": "https://mikanani.me/Home/Episode/4500725ed14b4d0623169c0de09162f34b38ad4d",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 无职转生～到了异世界就拿出真本事～ S2 / Mushoku Tensei S2 [00][1080P@60FPS][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:2ea4bd16b8601164b09257c4eb61795132472044&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 511159828,
+      "pub": "2023/07/05 23:00",
+      "page_url": "https://mikanani.me/Home/Episode/2ea4bd16b8601164b09257c4eb61795132472044",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] 无职转生，到了异世界就拿出真本事 第2季 / Mushoku Tensei 2nd Season - 00 [ViuTV][WEB-DL][1080p][AVC AAC][繁体外挂][MP4+ASS](正式版本)",
+      "magnet": "magnet:?xt=urn:btih:8f9cf7d88c610fdca8cd538286fee82f475a21fb&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 381891379,
+      "pub": "2023/07/02 23:34",
+      "page_url": "https://mikanani.me/Home/Episode/8f9cf7d88c610fdca8cd538286fee82f475a21fb",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  无职转生～到了异世界就拿出真本事 第二季 - 特别篇 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:2f33a7c51ad35390bba2a57496f3194e59973e9c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 630424862,
+      "pub": "2023/07/02 23:06",
+      "page_url": "https://mikanani.me/Home/Episode/2f33a7c51ad35390bba2a57496f3194e59973e9c",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  无职转生～到了异世界就拿出真本事 第二季 - 特别篇 [1080P][Baha][WEB-DL][AAC AVC][CHT][V2][MP4]",
+      "magnet": "magnet:?xt=urn:btih:473ee8c6e521ca99953a9d76f3f2c70d26097b25&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 629030256,
+      "pub": "2023/07/03 18:55",
+      "page_url": "https://mikanani.me/Home/Episode/473ee8c6e521ca99953a9d76f3f2c70d26097b25",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Lilith-Raws] 无职转生～到了异世界就拿出真本事 / Mushoku Tensei S02 - 00 [Baha][WebDL 1080p AVC AAC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:6ae3fda2930f9451fad883656f511ddb3e53380f&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 630036889,
+      "pub": "2023/07/03 04:24",
+      "page_url": "https://mikanani.me/Home/Episode/6ae3fda2930f9451fad883656f511ddb3e53380f",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 无职转生 II ～到了异世界就拿出真本事～ / Mushoku Tensei II: Isekai Ittara Honki Dasu - 00 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:85715a67dc46f41155643e0041c5a4e37a526033&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 186866728,
+      "pub": "2023/07/02 23:05",
+      "page_url": "https://mikanani.me/Home/Episode/85715a67dc46f41155643e0041c5a4e37a526033",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 无职转生～到了异世界就拿出真本事 第二季 / Mushoku Tensei II: Isekai Ittara Honki Dasu - 特别篇 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:9e7cf3cb757d1aa2d7a7664d4091a201718a5e4d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 630204661,
+      "pub": "2023/07/02 23:06",
+      "page_url": "https://mikanani.me/Home/Episode/9e7cf3cb757d1aa2d7a7664d4091a201718a5e4d",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GJ.Y"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] 无职转生，到了异世界就拿出真本事 第2季 / Mushoku Tensei 2nd Season - 00 [ViuTV][WEB-RIP][1080p][AVC AAC][CHT][SRT][MKV](先行版本)",
+      "magnet": "magnet:?xt=urn:btih:17002ef5164baf773022821ed827bf21fefb678d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 335124889,
+      "pub": "2023/07/02 23:32",
+      "page_url": "https://mikanani.me/Home/Episode/17002ef5164baf773022821ed827bf21fefb678d",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★07月新番★[无职转生 2期 / Mushoku Tensei S2][00][720p][简日双语][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:90b6857e585b9ecdf7b15762a8e3a2327a67666d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 205206323,
+      "pub": "2023/07/04 23:07",
+      "page_url": "https://mikanani.me/Home/Episode/90b6857e585b9ecdf7b15762a8e3a2327a67666d",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[无职转生 2期 / Mushoku Tensei S2][00][720p][繁日双语][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:1eb484e984f2fb630c41a44edb38ce5505dc5e46&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 205206323,
+      "pub": "2023/07/04 23:06",
+      "page_url": "https://mikanani.me/Home/Episode/1eb484e984f2fb630c41a44edb38ce5505dc5e46",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

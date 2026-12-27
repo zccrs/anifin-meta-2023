@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>今天也在夜间巡逻的远藤闻到泪水的气味，在建筑物屋顶上遇到一名因老师的一句话而在学校遭到欺凌的高中男生。远藤听到了他们的故事……</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:02:16</dateadded>
+  <title>The Bullied Child</title>
+  <rating>0</rating>
+  <year>2023</year>
+  <tmdbid>4249260</tmdbid>
+  <studio />
+  <art />
+  <actor>
+    <name>山田孝之</name>
+    <role>Heizō Endō (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/山/山田孝之/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>种崎敦美</name>
+    <role>Jūrō (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/种/种崎敦美/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>木村良平</name>
+    <role>Nii (voice)</role>
+    <type>Actor</type>
+    <sortorder>2</sortorder>
+    <thumb>/config/metadata/People/木/木村良平/folder.jpg</thumb>
+  </actor>
+  <showtitle>夜巡猫</showtitle>
+  <episode>2</episode>
+  <season>1</season>
+  <aired>2023-03-21</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>

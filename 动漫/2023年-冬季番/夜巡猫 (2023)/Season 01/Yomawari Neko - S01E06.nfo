@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>远藤今天又开始夜巡。他遇到一名女子，从她身上闻到了泪水的气味；她有一件事，23年来每天都没有间断过。远藤对她说了什么呢？</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:02:16</dateadded>
+  <title>I will remember</title>
+  <rating>0</rating>
+  <year>2023</year>
+  <tmdbid>4249276</tmdbid>
+  <studio />
+  <art />
+  <actor>
+    <name>山田孝之</name>
+    <role>Heizō Endō (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/山/山田孝之/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>种崎敦美</name>
+    <role>Jūrō (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/种/种崎敦美/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>木村良平</name>
+    <role>Nii (voice)</role>
+    <type>Actor</type>
+    <sortorder>2</sortorder>
+    <thumb>/config/metadata/People/木/木村良平/folder.jpg</thumb>
+  </actor>
+  <showtitle>夜巡猫</showtitle>
+  <episode>6</episode>
+  <season>1</season>
+  <aired>2023-03-24</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>

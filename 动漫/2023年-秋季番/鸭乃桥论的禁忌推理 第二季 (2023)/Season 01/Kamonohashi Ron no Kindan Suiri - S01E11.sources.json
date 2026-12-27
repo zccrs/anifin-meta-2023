@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "work_id": "958c4607062b",
+  "title": "鸭乃桥论的禁忌推理 第一季",
+  "year": "2023",
+  "tmdb": "216523",
+  "path": "动漫/2023年-秋季番/鸭乃桥论的禁忌推理 第二季 (2023)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[动漫国字幕组&LoliHouse] Kamonohashi Ron no Kindan Suiri / 鸭乃桥论的禁忌推理 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:K6QYHUJ4RQPTCAQF6PIWEQK54C3LY4LF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Dec 2023 21:23:27 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "动漫国字幕组&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  鸭乃桥论的禁忌推理 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20231211/570557d3d98aca2a563ea4b51f4b47997e5e8b0b.torrent",
+      "size": 351912576,
+      "pub": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 鸭乃桥论的禁忌推理 / Kamonohashi Ron no Kindan Suiri - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20231211/379ce4e92e0c076a4e36d57c148fcf5cdc43c9b6.torrent",
+      "size": 1471026304,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GJ.Y"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kamonohashi Ron no Kindan Suiri 2nd Season - 11 [1080p CR WEBRip HEVC EAC3][MultiSub][32159E96]",
+      "magnet": "magnet:?xt=urn:btih:6d446be64f5ea70cc4ea2f24b30ada44a1f13d7e&dn=%5BErai-raws%5D%20Kamonohashi%20Ron%20no%20Kindan%20Suiri%202nd%20Season%20-%2011%20%5B1080p%20CR%20WEBRip%20HEV",
+      "infohash": "6d446be64f5ea70cc4ea2f24b30ada44a1f13d7e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 16 Dec 2024 17:57:50 -0000",
+      "page_url": "https://nyaa.si/download/1912473.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kamonohashi Ron no Kindan Suiri 2nd Season - 11 [1080p CR WEB-DL AVC AAC][MultiSub][C70BA283]",
+      "magnet": "magnet:?xt=urn:btih:230f0b998dffe37bbb4d69dae77aece6039d3333&dn=%5BErai-raws%5D%20Kamonohashi%20Ron%20no%20Kindan%20Suiri%202nd%20Season%20-%2011%20%5B1080p%20CR%20WEB-DL%20AVC",
+      "infohash": "230f0b998dffe37bbb4d69dae77aece6039d3333",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 16 Dec 2024 15:33:48 -0000",
+      "page_url": "https://nyaa.si/download/1912407.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kamonohashi Ron no Kindan Suiri 2nd Season - 11 [720p CR WEB-DL AVC AAC][MultiSub][B1241095]",
+      "magnet": "magnet:?xt=urn:btih:201bc19fd7d5e3d2998173935030c7db4a84140f&dn=%5BErai-raws%5D%20Kamonohashi%20Ron%20no%20Kindan%20Suiri%202nd%20Season%20-%2011%20%5B720p%20CR%20WEB-DL%20AVC%20",
+      "infohash": "201bc19fd7d5e3d2998173935030c7db4a84140f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 16 Dec 2024 15:34:06 -0000",
+      "page_url": "https://nyaa.si/download/1912408.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kamonohashi Ron no Kindan Suiri 2nd Season - 11 [480p CR WEB-DL AVC AAC][MultiSub][2862FC36]",
+      "magnet": "magnet:?xt=urn:btih:6b84ab4a5d8d7ef232799472b4e3694cbde6111e&dn=%5BErai-raws%5D%20Kamonohashi%20Ron%20no%20Kindan%20Suiri%202nd%20Season%20-%2011%20%5B480p%20CR%20WEB-DL%20AVC%20",
+      "infohash": "6b84ab4a5d8d7ef232799472b4e3694cbde6111e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 16 Dec 2024 15:34:22 -0000",
+      "page_url": "https://nyaa.si/download/1912409.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

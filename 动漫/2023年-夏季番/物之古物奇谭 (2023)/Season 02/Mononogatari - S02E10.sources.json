@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "work_id": "a592ed606727",
+  "title": "物之古物奇谭 第二季",
+  "year": "2023",
+  "tmdb": "138948",
+  "path": "动漫/2023年-夏季番/物之古物奇谭 (2023)",
+  "season": 2,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[ANi] Malevolent Spirits Mononogatari -  物之古物奇谭 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230314/d512eb5d668868ece1c402cd3969c5ec9ad6e418.torrent",
+      "size": 377413952,
+      "pub": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Lilith-Raws] 物之古物奇谭 / Mononogatari - 10 [Baha][WEB-DL][1080p][AVC AAC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230314/a0bbacfc3fadabbb58300dc43fe681410d2b3088.torrent",
+      "size": 376994528,
+      "pub": "",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[神楽坂 まひろ] 物之古物奇谭 / Mononogatari - 10 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230314/3e7fae3e20328f9ccc692d42f4e4ea4bd3f9b054.torrent",
+      "size": 220169504,
+      "pub": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "神楽坂 まひろ"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Judas] Mononogatari - S02E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:53e02f0a2f3ee443a7e8b021bb99aada5e0fdf3d&dn=%5BJudas%5D%20Mononogatari%20-%20S02E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28Weekly%29",
+      "infohash": "53e02f0a2f3ee443a7e8b021bb99aada5e0fdf3d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 04 Sep 2023 17:59:49 -0000",
+      "page_url": "https://nyaa.si/download/1712950.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[EMBER] Mononogatari S02E10 [1080p] [HEVC WEBRip] (Malevolent Spirits: Mononogatari)",
+      "magnet": "magnet:?xt=urn:btih:f3681c69307bea5b79a50ba3ee14481f21be06b5&dn=%5BEMBER%5D%20Mononogatari%20S02E10%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Malevolent%20Spirits%3A%20Mononogat",
+      "infohash": "f3681c69307bea5b79a50ba3ee14481f21be06b5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 05 Sep 2023 11:31:01 -0000",
+      "page_url": "https://nyaa.si/download/1713314.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

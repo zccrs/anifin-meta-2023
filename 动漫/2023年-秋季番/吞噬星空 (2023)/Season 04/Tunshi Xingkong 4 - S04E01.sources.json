@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "work_id": "070078ee731c",
+  "title": "吞噬星空 第四季",
+  "year": "2023",
+  "tmdb": "292492",
+  "path": "动漫/2023年-秋季番/吞噬星空 (2023)",
+  "season": 4,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 4,
+      "release_title": "[Troy] Tunshi Xingkong - Swallowed Star - 吞噬星空 - 01 [WEB 1080p][Multiple Subtitle]",
+      "magnet": "magnet:?xt=urn:btih:b593f3612c7f269eedd6afc8178f8ebae61381a7&dn=%5BTroy%5D%20Tunshi%20Xingkong%20-%20Swallowed%20Star%20-%20%E5%90%9E%E5%99%AC%E6%98%9F%E7%A9%BA%20-%2001%20%5BWEB%201080p%5D%5BMultiple%20Subtitl",
+      "infohash": "b593f3612c7f269eedd6afc8178f8ebae61381a7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Dec 2020 22:50:42 -0000",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Troy"
+      },
+      "episode": 1
+    }
+  ]
+}

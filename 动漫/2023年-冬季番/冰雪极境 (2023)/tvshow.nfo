@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <title>冰雪极境</title>
+  <originaltitle>冰雪极境</originaltitle>
+  <year>2023</year>
+  <plot>位于天鹅座角上被冰雪覆盖的荒芜行星。神秘生物突然从地下的黑暗中现身，开始袭击居民。
+在看不到明天的恐惧中，人类能否生存下去？</plot>
+  <rating>4.6</rating>
+  <uniqueid type="tmdb" default="true">217710</uniqueid>
+  <tmdbid>217710</tmdbid>
+  <uniqueid type="imdb">tt14837962</uniqueid>
+  <imdbid>tt14837962</imdbid>
+  <genre>惊悚</genre>
+  <genre>科幻</genre>
+  <genre>恐怖</genre>
+</tv>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>远藤今天又在夜巡。他闻到泪水的气味，来到一家咖喱店。他在那里遇到一名男子，男子有一段想让别人听听的故事。远藤听后……</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:02:16</dateadded>
+  <title>What's Happening Today</title>
+  <rating>0</rating>
+  <year>2023</year>
+  <tmdbid>4249288</tmdbid>
+  <studio />
+  <art />
+  <actor>
+    <name>山田孝之</name>
+    <role>Heizō Endō (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/山/山田孝之/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>种崎敦美</name>
+    <role>Jūrō (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/种/种崎敦美/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>木村良平</name>
+    <role>Nii (voice)</role>
+    <type>Actor</type>
+    <sortorder>2</sortorder>
+    <thumb>/config/metadata/People/木/木村良平/folder.jpg</thumb>
+  </actor>
+  <showtitle>夜巡猫</showtitle>
+  <episode>11</episode>
+  <season>1</season>
+  <aired>2023-03-26</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>

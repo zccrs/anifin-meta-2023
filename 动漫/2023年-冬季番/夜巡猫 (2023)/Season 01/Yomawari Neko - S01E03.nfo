@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>一名商人坐在公园的长椅上，今天也在夜间巡逻的远藤闻到泪水的气味来到他身边。他连买一份半价午餐都很吃力，但在遇到远藤之后……</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:02:16</dateadded>
+  <title>Hero</title>
+  <rating>0</rating>
+  <year>2023</year>
+  <tmdbid>4249262</tmdbid>
+  <studio />
+  <art />
+  <actor>
+    <name>山田孝之</name>
+    <role>Heizō Endō (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/山/山田孝之/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>种崎敦美</name>
+    <role>Jūrō (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/种/种崎敦美/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>木村良平</name>
+    <role>Nii (voice)</role>
+    <type>Actor</type>
+    <sortorder>2</sortorder>
+    <thumb>/config/metadata/People/木/木村良平/folder.jpg</thumb>
+  </actor>
+  <showtitle>夜巡猫</showtitle>
+  <episode>3</episode>
+  <season>1</season>
+  <aired>2023-03-21</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>
