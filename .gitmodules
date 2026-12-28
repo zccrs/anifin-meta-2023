@@ -1,0 +1,4 @@
+[submodule "media"]
+	path = media
+	url = ../anifin-media-2023.git
+	update = none
