@@ -43,12 +43,45 @@
         "group": "GM-Team"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "火凤燎原 第3话 傻瓜",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-05-06",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep736716",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1609200
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 736716,
+        "cid": 1341501311,
+        "bvid": "BV1HL41187KF",
+        "season_id": 28751,
+        "title": "3",
+        "long_title": "傻瓜",
+        "duration_ms": 1609200
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

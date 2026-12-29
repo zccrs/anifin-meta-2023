@@ -332,12 +332,45 @@
         "group": "SubsPlease"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "国王排名 勇气的宝箱 第10话 剑王复活",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-06-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep748245",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1376000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 748245,
+        "cid": 1162333303,
+        "bvid": "BV1Ks4y1y7KC",
+        "season_id": 44863,
+        "title": "10",
+        "long_title": "剑王复活",
+        "duration_ms": 1376000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

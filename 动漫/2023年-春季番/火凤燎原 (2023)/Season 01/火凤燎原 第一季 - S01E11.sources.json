@@ -43,12 +43,45 @@
         "group": "GM-Team"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "火凤燎原 第11话 不是人",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-07-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep736724",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1501800
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 736724,
+        "cid": 1440352493,
+        "bvid": "BV1os4y1r7dq",
+        "season_id": 28751,
+        "title": "11",
+        "long_title": "不是人",
+        "duration_ms": 1501800
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "638b580e18fe",
+  "title": "小绿和小蓝 第二季 魔王篇",
+  "year": "2023",
+  "tmdb": "101201",
+  "path": "动漫/2023年-夏季番/小绿和小蓝 第二季 魔王篇 (2023)",
+  "season": 2,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "小绿和小蓝 第二季 第12话 你是甜党还是咸党？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-09-20",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep755805",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 471000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 755805,
+        "cid": 1272102467,
+        "bvid": "BV14w411e7g2",
+        "season_id": 43339,
+        "title": "12",
+        "long_title": "你是甜党还是咸党？",
+        "duration_ms": 471000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

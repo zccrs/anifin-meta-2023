@@ -43,12 +43,45 @@
         "group": "GM-Team"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "火凤燎原 第6话 战神",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-05-27",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep736719",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1512000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 736719,
+        "cid": 1142865603,
+        "bvid": "BV1ZN411y7vG",
+        "season_id": 28751,
+        "title": "6",
+        "long_title": "战神",
+        "duration_ms": 1512000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

@@ -420,12 +420,47 @@
         "group": "喵萌奶茶屋"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "[4K] 第1集 [无职转生 第2季 Part2 下半篇]卢迪终于要结婚了！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1WF4m1T7jd",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "死神冷阎",
+        "play": 3960,
+        "duration_ms": 1545000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1WF4m1T7jd",
+        "title": "[4K] 第1集 [无职转生 第2季 Part2 下半篇]卢迪终于要结婚了！",
+        "long_title": "",
+        "duration_ms": 1545000,
+        "author": "死神冷阎",
+        "play": 3960
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

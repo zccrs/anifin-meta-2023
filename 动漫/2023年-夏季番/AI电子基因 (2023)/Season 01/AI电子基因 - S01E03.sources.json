@@ -184,12 +184,46 @@
         "group": "Skymoon-Raws"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "AI电子基因第3集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Ah4y127cZ",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "账号已注销",
+        "play": 139,
+        "duration_ms": 1141000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Ah4y127cZ",
+        "title": "AI电子基因第3集",
+        "long_title": "",
+        "duration_ms": 1141000,
+        "author": "账号已注销",
+        "play": 139
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

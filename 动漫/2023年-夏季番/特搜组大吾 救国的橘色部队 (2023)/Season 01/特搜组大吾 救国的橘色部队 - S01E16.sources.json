@@ -178,6 +178,39 @@
         "group": "SubsPlease"
       },
       "episode": 16
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "特搜组大吾 救国的橘色部队第16集摩斯密码",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1TD4a6kEvZ",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "救國的橘衣消防員",
+        "play": 227,
+        "duration_ms": 1874000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1TD4a6kEvZ",
+        "title": "特搜组大吾 救国的橘色部队第16集摩斯密码",
+        "long_title": "",
+        "duration_ms": 1874000,
+        "author": "救國的橘衣消防員",
+        "play": 227
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -185,6 +218,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

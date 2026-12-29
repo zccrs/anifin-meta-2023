@@ -43,12 +43,45 @@
         "group": "GM-Team"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "火凤燎原 第7话 又一个傻瓜",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-06-03",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep736720",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1352720
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 736720,
+        "cid": 1402573519,
+        "bvid": "BV1nW4y1R7TC",
+        "season_id": 28751,
+        "title": "7",
+        "long_title": "又一个傻瓜",
+        "duration_ms": 1352720
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

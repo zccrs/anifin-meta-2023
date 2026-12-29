@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "779fa8d82b48",
+  "title": "少年歌行 海外仙山篇",
+  "year": "2023",
+  "tmdb": "",
+  "path": "动漫/2023年-秋季番/少年歌行 海外仙山篇 (2023)",
+  "season": 3,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 3,
+      "release_title": "少年歌行 海外仙山篇 第7话 长风破浪",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-11-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep780271",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1173000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 780271,
+        "cid": 1347546605,
+        "bvid": "BV1H64y1L79L",
+        "season_id": 45734,
+        "title": "7",
+        "long_title": "长风破浪",
+        "duration_ms": 1173000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

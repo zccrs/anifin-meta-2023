@@ -400,12 +400,45 @@
         "group": "SubsPlease"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "国王排名 勇气的宝箱 第8话 卡克的憧憬 | 伟大的母亲",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-06-01",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep748243",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1376000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 748243,
+        "cid": 1148122441,
+        "bvid": "BV1BM4y1e7V3",
+        "season_id": 44863,
+        "title": "8",
+        "long_title": "卡克的憧憬 | 伟大的母亲",
+        "duration_ms": 1376000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

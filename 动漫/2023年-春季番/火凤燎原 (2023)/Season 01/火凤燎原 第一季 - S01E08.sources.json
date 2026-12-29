@@ -43,12 +43,45 @@
         "group": "GM-Team"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "火凤燎原 第8话 天才",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-06-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep736721",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1811080
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 736721,
+        "cid": 1402573547,
+        "bvid": "BV17P411B75t",
+        "season_id": 28751,
+        "title": "8",
+        "long_title": "天才",
+        "duration_ms": 1811080
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

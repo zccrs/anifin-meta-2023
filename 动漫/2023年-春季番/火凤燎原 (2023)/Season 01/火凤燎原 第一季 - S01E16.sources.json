@@ -1,1 +1,62 @@
-{"schema":1,"work_id":"289580b0d87f","title":"火凤燎原","year":"2023","tmdb":"225458","path":"动漫/2023年-春季番/火凤燎原 (2023)","season":1,"episode":16,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[GJ.Y] 火凤燎原 / The Ravages of Time - 16 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230807/a49e7f5cd6c142c9ea6d1d6f470bae27ed7da4ff.torrent","size":810916224,"pub":"2023-08-07T11:01:36.723","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"GJ.Y"},"episode":16}]}
+{
+  "schema": 1,
+  "work_id": "289580b0d87f",
+  "title": "火凤燎原",
+  "year": "2023",
+  "tmdb": "225458",
+  "path": "动漫/2023年-春季番/火凤燎原 (2023)",
+  "season": 1,
+  "episode": 16,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 火凤燎原 / The Ravages of Time - 16 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230807/a49e7f5cd6c142c9ea6d1d6f470bae27ed7da4ff.torrent",
+      "size": 810916224,
+      "pub": "2023-08-07T11:01:36.723",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
+      },
+      "episode": 16
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "火凤燎原 第16话 火凤燎原",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-08-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep736729",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1622000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 736729,
+        "cid": 1223707239,
+        "bvid": "BV1Mk4y1g7tj",
+        "season_id": 28751,
+        "title": "16",
+        "long_title": "火凤燎原",
+        "duration_ms": 1622000
+      }
+    }
+  ]
+}

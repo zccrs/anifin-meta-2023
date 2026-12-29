@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "638b580e18fe",
+  "title": "小绿和小蓝 第二季 魔王篇",
+  "year": "2023",
+  "tmdb": "101201",
+  "path": "动漫/2023年-夏季番/小绿和小蓝 第二季 魔王篇 (2023)",
+  "season": 2,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 2,
+      "release_title": "小绿和小蓝 第二季 第6话 霸道魔王摸头杀！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-08-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep755799",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 502000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 755799,
+        "cid": 1226840195,
+        "bvid": "BV1yN411b7ex",
+        "season_id": 43339,
+        "title": "6",
+        "long_title": "霸道魔王摸头杀！",
+        "duration_ms": 502000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

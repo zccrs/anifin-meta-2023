@@ -43,12 +43,45 @@
         "group": "GM-Team"
       },
       "episode": 4
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "火凤燎原 第4话 洛阳",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-05-13",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep736717",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1350720
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 736717,
+        "cid": 1341501208,
+        "bvid": "BV1Sh4y1b7i7",
+        "season_id": 28751,
+        "title": "4",
+        "long_title": "洛阳",
+        "duration_ms": 1350720
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

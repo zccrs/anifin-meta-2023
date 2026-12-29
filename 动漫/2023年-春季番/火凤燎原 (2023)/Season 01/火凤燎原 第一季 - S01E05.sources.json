@@ -43,12 +43,45 @@
         "group": "GM-Team"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "火凤燎原 第5话 一奇",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-05-20",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep736718",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1499960
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 736718,
+        "cid": 1341501254,
+        "bvid": "BV1os4y1M7Zr",
+        "season_id": 28751,
+        "title": "5",
+        "long_title": "一奇",
+        "duration_ms": 1499960
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],
