@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
   <title>师兄啊师兄 第一季</title>
+  <season_number>1</season_number>
+  <season_label>第一季</season_label>
   <series_id>tmdb:218642</series_id>
   <originaltitle>师兄啊师兄</originaltitle>
   <year>2023</year>
