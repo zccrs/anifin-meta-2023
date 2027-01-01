@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "4c1ad4c4b15e",
+  "title": "葬送的芙莉莲 ～●●的魔法～",
+  "year": "2023",
+  "tmdb": "",
+  "path": "动漫/2023年-秋季番/葬送的芙莉莲 ～●●的魔法～ (2023)",
+  "season": 0,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 0,
+      "release_title": "葬送的芙莉莲 ～●●的魔法～ 第9集（合集 P9）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1XrCjzhEfY/?p=9",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "记忆中的秋天",
+        "play": 9714,
+        "duration_ms": 79000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1XrCjzhEfY",
+        "title": "葬送的芙莉莲 ～●●的魔法～ 第9集（合集 P9）",
+        "long_title": "",
+        "duration_ms": 79000,
+        "page": 9,
+        "author": "记忆中的秋天",
+        "play": 9714
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
