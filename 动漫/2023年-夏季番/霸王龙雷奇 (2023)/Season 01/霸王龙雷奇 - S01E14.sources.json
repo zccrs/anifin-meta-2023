@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "work_id": "a11fbf9bdc65",
+  "title": "霸王龙雷奇",
+  "year": "2023",
+  "tmdb": "238744",
+  "path": "动漫/2023年-夏季番/霸王龙雷奇 (2023)",
+  "season": 1,
+  "episode": 14,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 霸王龙雷奇之雷奇知多少 - 第14话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:bd2ad9d7c639ddcae661660231276662d42db600&dn=%5BDoomdos%5D%20-%20%E9%9C%B8%E7%8E%8B%E9%BE%99%E9%9B%B7%E5%A5%87%E4%B9%8B%E9%9B%B7%E5%A5%87%E7%9F%A5%E5%A4%9A%E5%B0%91%20-%20%E7%AC%AC14%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "bd2ad9d7c639ddcae661660231276662d42db600",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 11 Aug 2026 16:24:42 -0000",
+      "page_url": "https://nyaa.si/download/2144935.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 14
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
